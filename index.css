@@ -1,0 +1,45 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-family: 'Roboto', sans-serif;
+    
+}
+body, html{
+      width: 100%;
+      height: 100%;
+      
+      
+}
+
+#mainpage{ 
+    background: url(./photo-1767132254773-72b8e48b5393.avif);
+    width: 100%;
+      height: 100%;
+      background-size: cover;
+      background-repeat: no-repeat;
+       background-position: center;
+       padding-left: 7rem;
+       padding-right: 7rem;
+       
+}
+
+.oguzhandemir{ 
+    color: white;
+    justify-content: center;
+    display: flex;
+    padding-top: 6rem;
+    font-size: 60px;
+    text-decoration: underline;
+
+}
+
+.information{
+    color: white;
+    text-indent: 2em;
+    font-size: large;
+    text-align: center;
+    padding-top: 7rem;
+}
